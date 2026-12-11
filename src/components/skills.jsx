@@ -7,9 +7,9 @@ const skills = [
   { name: "Networking", detail: "TCP/IP · DNS · Routing · Network security" },
   { name: "Microsoft 365", detail: "Microsoft 365 · Entra ID fundamentals" },
   { name: "Linux", detail: "Command line · Basic administration" },
+  { name: "GitHub Actions", detail: "CI/CD · Workflow automation · Build pipelines" },
   { name: "React", detail: "Frontend development · Building projects" },
 ];
-
 
   return (
     <section id="skills" className="mx-auto max-w-6xl px-5 py-24 lg:px-8">
