@@ -20,6 +20,3 @@ body {
 
 a { text-decoration: none; }
 ::selection { background: rgba(56, 189, 248, 0.3); }
-body {
-  background: red !important;
-}
