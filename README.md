@@ -1,16 +1,94 @@
-# React + Vite
+# Azure Cloud Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal cloud portfolio built with React and deployed to Microsoft Azure App Service. This project demonstrates my practical learning in cloud computing, infrastructure as code, and CI/CD automation.
 
-Currently, two official plugins are available:
+**Live Website:** https://sphumelele-cloud-portfolio.azurewebsites.net/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I built this project to apply my knowledge of Microsoft Azure, Terraform, GitHub Actions, and React by creating and deploying a working portfolio website.
 
-## Expanding the ESLint configuration
+The project combines application development, infrastructure provisioning, and automated build workflows to demonstrate how different technologies can work together in a cloud environment.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| React | Building the portfolio frontend |
+| Vite | Development server and production build tooling |
+| Tailwind CSS | Styling and responsive design |
+| Microsoft Azure App Service | Hosting the web application |
+| Terraform | Infrastructure as Code (IaC) |
+| GitHub Actions | CI/CD workflow automation |
+
+## Architecture
+
+The project uses the following workflow:
+
+1. Application code is maintained in GitHub.
+2. GitHub Actions runs the CI workflow when code is pushed or a pull request is opened.
+3. The workflow installs dependencies.
+4. ESLint checks the application.
+5. Vite builds the production application.
+6. The build artifact is used in the deployment workflow.
+7. The application is deployed to Azure App Service.
+
+Terraform is used to provision and manage the Azure infrastructure.
+
+## Features
+
+- Responsive personal portfolio website.
+- About section and technical skills.
+- Projects showcase.
+- Certifications section.
+- Contact section.
+- Automated application build.
+- CI/CD workflow using GitHub Actions.
+- Azure-hosted production website.
+- Infrastructure provisioning using Terraform.
+
+## CI/CD Pipeline
+
+The GitHub Actions workflow includes:
+
+- Push and pull request triggers.
+- Manual workflow execution.
+- Node.js setup.
+- Dependency installation.
+- Linting.
+- Production build.
+- Build artifact upload and download.
+- Deployment to Azure App Service from the main branch.
+
+## Infrastructure
+
+Azure infrastructure is provisioned using Terraform, helping make resource configuration repeatable and version-controlled.
+
+## Future Improvements
+
+- Integrate Azure Application Insights for application monitoring.
+- Explore performance metrics and availability monitoring.
+- Improve application observability.
+- Continue expanding Azure and DevOps capabilities.
+
+## What I Learned
+
+Through this project, I gained practical experience with:
+
+- Hosting applications using Azure App Service.
+- Understanding the relationship between web applications and cloud hosting.
+- Provisioning Azure infrastructure with Terraform.
+- Building CI/CD workflows using GitHub Actions.
+- Managing production builds for React applications.
+- Connecting application development with cloud infrastructure and automation.
+
+## Live Demo
+
+**Visit my portfolio:**  
+https://sphumelele-cloud-portfolio.azurewebsites.net/
+
+---
+
+Built as part of my ongoing journey into Cloud Engineering and DevOps.
