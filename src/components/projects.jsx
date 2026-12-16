@@ -18,7 +18,7 @@ function Projects() {
       ],
       status: "LIVE",
       link: "https://github.com/sphumelelendlovu26/cloud-portfolio",
-      liveLink: "https://sphumelele-cloud-portfolio.azurewebsites.net/#contact",
+      liveLink: "https://sphumelele-cloud-portfolio.azurewebsites.net",
     },
     {
       number: "02",
@@ -38,7 +38,7 @@ function Projects() {
         "Reusable Terraform configuration for provisioning Azure networking resources, with variables, locals, loops and dynamic network security rules.",
       tags: ["Terraform", "HCL", "Azure"],
       status: "IN PROGRESS",
-      link: "https://github.com/",
+      link: "https://github.com/sphumelelendlovu26/cloud-portfolio-infrastructure",
     },
   ];
 
@@ -98,17 +98,6 @@ function Projects() {
                 >
                   GitHub repository ↗
                 </a>
-
-                {project.liveLink && (
-                  <a
-                    href={project.liveLink}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-300 hover:text-emerald-200"
-                  >
-                    Live website ↗
-                  </a>
-                )}
               </div>
             </article>
           ))}
